@@ -155,7 +155,7 @@ const NavDiv = () => {
       </div>
     <div ref={AllLinksRef} className="lg:mt-0 mt-[86px] lg:pt-0 pt-[83px] relative">
 
-      <div className=" absolute lg:top-4 top-[-73px]">
+      <div className=" relative lg:top-4 top-[-150px]">
         <div className="flex  w-full">
         <div className="px-4 lg:mt-0 mt-[-10px] lg:mr-0 mr-[-175px]">
             <svg className="lg:w-28 w-20" xmlns="http://www.w3.org/2000/svg"  width="103" height="44" viewBox="0 0 103 44">
@@ -164,7 +164,7 @@ const NavDiv = () => {
         </div>
         <div onClick={()=>{
           setNavCome(false);
-        }} ref={CrossRef} className="group lg:mt-0 mt-[-2px] lg:ml-[80vw] relative  ml-auto mr-4 lg:h-20 h-7 lg:w-28 w-7 lg:mt-0 mt-2  cursor-pointer   ">
+        }} ref={CrossRef} className="group lg:mt-0 mt-[-2px] lg:ml-[80vw] right-6 top-2 absolute   ml-auto mr-1 lg:h-20 h-7 lg:w-28 w-7 lg:mt-0 mt-2  cursor-pointer   ">
               <div className="group-hover:bg-[#D3FD50] absolute -rotate-45 bg-white origin-top h-10 lg:h-40 w-0.5 "> </div>
               <div className="group-hover:bg-[#D3FD50] absolute rotate-45 bg-white origin-top right-0 h-10 lg:h-40 w-0.5 "> </div>
         </div>
