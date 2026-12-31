@@ -164,7 +164,7 @@ const NavDiv = () => {
         </div>
         <div onClick={()=>{
           setNavCome(false);
-        }} ref={CrossRef} className="group lg:mt-0 mt-[-2px] lg:ml-[80vw]  ml-[445px] lg:h-20 h-7 lg:w-28 w-7 lg:mt-0 mt-2  cursor-pointer   ">
+        }} ref={CrossRef} className="group lg:mt-0 mt-[-2px] lg:ml-[80vw]  ml-[434px] lg:h-20 h-7 lg:w-28 w-7 lg:mt-0 mt-2  cursor-pointer   ">
               <div className="group-hover:bg-[#D3FD50] absolute -rotate-45 bg-white origin-top h-10 lg:h-40 w-0.5 "> </div>
               <div className="group-hover:bg-[#D3FD50] absolute rotate-45 bg-white origin-top right-0 h-10 lg:h-40 w-0.5 "> </div>
         </div>
